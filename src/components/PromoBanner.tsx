@@ -26,7 +26,6 @@ export function PromoBanner({ code, title = PROMO_DEFAULTS.title, subtitle = PRO
   };
   return (
     <aside aria-label="Promo code" data-promo-code={code} className="not-prose my-10 relative overflow-hidden rounded-[28px] bg-[#0B1215] text-white">
-      <div aria-hidden className="absolute -right-10 -top-16 w-[420px] h-[420px] rounded-full bg-[radial-gradient(circle,rgba(6,224,245,.35),rgba(6,224,245,0)_65%)]" />
       <div className="relative p-6 md:p-10 grid gap-2 md:gap-6 md:grid-cols-[1fr_300px] items-center">
         <div className="min-w-0">
           <div className="text-[24px] md:text-[28px] font-bold leading-tight">{title}</div>
@@ -43,7 +42,7 @@ export function PromoBanner({ code, title = PROMO_DEFAULTS.title, subtitle = PRO
             </button>
           </div>
         </div>
-        <img src={`${import.meta.env.BASE_URL}promo-hand.png`} alt="" aria-hidden className="mx-auto w-[260px] md:w-[360px] max-w-none mt-8 -mb-6 md:-my-6 md:-mr-12 md:ml-auto pointer-events-none select-none" />
+        ` &lt;img src={ˋ${import.meta.env.BASE_URL}promo-hand.pngˋ} alt="" aria-hidden className="mx-auto w-[260px] md:w-[360px] max-w-none mt-2 -mb-6 md:-my-6 md:-mr-12 md:ml-auto pointer-events-none select-none" /&gt; `
       </div>
     </aside>
   );
