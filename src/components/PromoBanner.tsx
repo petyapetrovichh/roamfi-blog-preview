@@ -10,11 +10,11 @@ export type PromoProps = { code: string; title?: string; subtitle?: string };
 
 /** Template block. In the article Markdown write a fenced block:
  *
- *   ```promo
+ *   (a fenced block with the language "promo")
  *   code: BLOGUK5
  *   title: optional, replaces the default title
  *   subtitle: optional, replaces the default subtitle
- *   ```
+ *   (end of block)
  *
  * Put it anywhere in the text. One promo code per article (system code, not referral) so purchases can be attributed to the article. */
 export function PromoBanner({ code, title = PROMO_DEFAULTS.title, subtitle = PROMO_DEFAULTS.subtitle }: PromoProps) {
@@ -42,13 +42,13 @@ export function PromoBanner({ code, title = PROMO_DEFAULTS.title, subtitle = PRO
             </button>
           </div>
         </div>
-        ` &lt;img src={ˋ${import.meta.env.BASE_URL}promo-hand.pngˋ} alt="" aria-hidden className="mx-auto w-[260px] md:w-[360px] max-w-none mt-2 -mb-6 md:-my-6 md:-mr-12 md:ml-auto pointer-events-none select-none" /&gt; `
+        `` &lt;img src={import.meta.env.BASE_URL + "promo-hand.png"} alt="" aria-hidden className="mx-auto w-[260px] md:w-[360px] max-w-none mt-2 -mb-6 md:-my-6 md:-mr-12 md:ml-auto pointer-events-none select-none" /&gt; ``
       </div>
     </aside>
   );
 }
 
-/** Parses the simple "key: value" lines of a ```promo block. */
+/** Parses the simple "key: value" lines of a promo block. */
 export function parsePromo(src: string): PromoProps | null {
   const out: Record<string, string> = {};
   for (const line of src.split("\n")) {
