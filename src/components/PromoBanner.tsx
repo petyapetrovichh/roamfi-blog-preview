@@ -42,7 +42,7 @@ export function PromoBanner({ code, title = PROMO_DEFAULTS.title, subtitle = PRO
             </button>
           </div>
         </div>
-        `` &lt;img src={import.meta.env.BASE_URL + "promo-hand.png"} alt="" aria-hidden className="mx-auto w-[260px] md:w-[360px] max-w-none mt-2 -mb-6 md:-my-6 md:-mr-12 md:ml-auto pointer-events-none select-none" /&gt; ``
+        <img src={import.meta.env.BASE_URL + "promo-hand.png"} alt="" aria-hidden className="mx-auto w-[260px] md:w-[360px] max-w-none mt-2 -mb-6 md:-my-6 md:-mr-12 md:ml-auto pointer-events-none select-none" />
       </div>
     </aside>
   );
